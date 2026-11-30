@@ -9,7 +9,7 @@ pydantic==2.14.1
     # via ai-governance-control-plane
 pydantic-core==2.50.1
     # via pydantic
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via
     #   ai-governance-control-plane
     #   ai-governance-copilot-agent
